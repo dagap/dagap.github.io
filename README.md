@@ -47,11 +47,29 @@ still contains `{{…}}` are hidden automatically by CSS until filled in.
 
 Copy the `PROJECT CARD TEMPLATE` comment block in `index.html`.
 
+## Medical / health projects
+
+Software that looks diagnostic can fall under the EU Medical Device Regulation.
+For any medical-imaging or health project:
+
+- Keep the `card-disclaimer` line from the card template on its card.
+- Put this at the top of the project's README and on any live demo page:
+
+  > **Research demonstration.** This software is not a medical device and is
+  > not intended for clinical or diagnostic use. Results must not be used to
+  > make decisions about patients.
+
+- Use only openly licensed, de-identified data; never real patient data.
+  Check each dataset's licence/DUA before showing images publicly.
+
 ## Keeping it legally clean (Germany)
 
 - Never add Google Fonts, analytics, YouTube/Maps/Calendly embeds, social
   widgets or CDN scripts without updating `datenschutz.html` and checking
   whether consent is needed (TDDDG § 25).
 - Every page on this domain needs the Impressum/Datenschutz links — including
-  sub-sites like `/trade-republic-pnl-ledger/` (separate repo).
+  sub-sites like `/pnl-ledger/` (separate repo `dagap/pnl-ledger`).
 - Only publish testimonials with the person's written permission.
+- Services are B2B only (stated in Contact and footer) — keep it that way unless
+  you add consumer-law content (Widerrufsbelehrung, gross prices, etc.).
+- Don't use third-party brand names in project/repo names.

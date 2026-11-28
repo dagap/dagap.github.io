@@ -3,6 +3,29 @@
    Plain CSS, no build step. Dark by default, light via toggle.
    ───────────────────────────────────────────────────────────── */
 
+/* ── Fonts (self-hosted — never load fonts from Google or any CDN) ── */
+@font-face {
+  font-family: "Inter";
+  src: url("./assets/fonts/inter-latin-wght-normal.woff2") format("woff2");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Inter";
+  src: url("./assets/fonts/inter-latin-wght-italic.woff2") format("woff2");
+  font-weight: 100 900;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "JetBrains Mono";
+  src: url("./assets/fonts/jetbrains-mono-latin-wght-normal.woff2") format("woff2");
+  font-weight: 100 800;
+  font-style: normal;
+  font-display: swap;
+}
+
 :root {
   --bg:        #0d1117;
   --bg-soft:   #161b22;
@@ -16,8 +39,8 @@
   --accent:    #3fb950;
   --accent-hi: #56d364;
   --shadow:    0 1px 3px rgba(0,0,0,.4), 0 8px 24px rgba(0,0,0,.25);
-  --mono: ui-monospace, "SF Mono", "JetBrains Mono", "Fira Code", Menlo, Consolas, monospace;
-  --sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+  --sans: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
   --maxw: 960px;
 }
 
@@ -227,7 +250,7 @@ section[id] { scroll-margin-top: 72px; }
   letter-spacing: .02em;
 }
 .hero h1 {
-  font-size: clamp(2.1rem, 5.2vw, 3.4rem);
+  font-size: clamp(2rem, 4.6vw, 3.05rem);
   line-height: 1.08;
   margin: 0 0 1.1rem;
   letter-spacing: -.03em;
@@ -246,8 +269,8 @@ section[id] { scroll-margin-top: 72px; }
   margin: 0 0 1.6rem;
   max-width: 62ch;
 }
-.proof span { white-space: nowrap; }
-.proof span + span::before { content: "·"; margin: 0 .5rem; color: var(--accent); }
+.proof span { display: block; padding-left: .9rem; position: relative; }
+.proof span::before { content: "·"; position: absolute; left: 0; color: var(--accent); font-weight: 700; }
 .cta-row { display: flex; flex-wrap: wrap; gap: .8rem; margin-bottom: 1rem; }
 .text-links { display: flex; gap: 1.3rem; margin: 0; font-family: var(--mono); font-size: .85rem; }
 .text-links a { color: var(--text-dim); text-decoration: none; padding: .3rem 0; }
@@ -282,10 +305,6 @@ section[id] { scroll-margin-top: 72px; }
   .avatar.img-missing::after { font-size: 2.2rem; }
 }
 
-@media (max-width: 1000px) {
-  .proof span { display: block; white-space: normal; padding-left: .9rem; position: relative; }
-  .proof span::before, .proof span + span::before { content: "·"; position: absolute; left: 0; margin: 0; color: var(--accent); }
-}
 
 /* ── Buttons ─────────────────────────────────────────────── */
 .btn {
@@ -378,6 +397,15 @@ section[id] { scroll-margin-top: 72px; }
 }
 .card-metric span { display: block; font-size: .8rem; font-weight: 400; letter-spacing: 0; color: var(--text-dim); margin-top: .2rem; }
 .card-desc { color: var(--text-dim); font-size: .9rem; margin: 0 0 1rem; }
+.card-disclaimer {
+  margin: -.4rem 0 1rem;
+  padding: .45rem .7rem;
+  font-size: .78rem;
+  color: var(--text-dim);
+  background: var(--bg-soft);
+  border: 1px solid var(--border);
+  border-radius: 6px;
+}
 .stack {
   list-style: none;
   padding: 0; margin: 0 0 1.2rem;
@@ -515,6 +543,7 @@ section[id] { scroll-margin-top: 72px; }
 .contact-lede { color: var(--text-dim); max-width: 58ch; margin: 0 0 1.6rem; font-size: 1.05rem; }
 .contact-links { display: flex; flex-wrap: wrap; gap: .8rem; }
 .contact-links .btn svg { flex: none; }
+.b2b-note { margin-top: .4rem !important; }
 .contact-note { margin: 1.6rem 0 0; font-family: var(--mono); font-size: .8rem; color: var(--text-mute); }
 
 /* Unfilled {{PLACEHOLDER}} links stay hidden until the owner fills them in. */

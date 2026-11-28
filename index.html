@@ -54,6 +54,7 @@
   /* Set theme before first paint to avoid a dark→light flash. */
   (function(){try{var t=localStorage.getItem("theme");if(!t&&matchMedia("(prefers-color-scheme: light)").matches)t="light";if(t)document.documentElement.setAttribute("data-theme",t);}catch(e){}document.documentElement.classList.add("js");})();
 </script>
+<link rel="preload" href="./assets/fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="./style.css">
 </head>
 <body id="top">
@@ -224,6 +225,8 @@
           <p class="card-problem">ONE-LINE PROBLEM STATEMENT</p>
           <p class="card-metric">HEADLINE METRIC <span>what the metric means</span></p>
           <p class="card-desc">One or two lines of supporting detail.</p>
+          <!-- MEDICAL / HEALTH PROJECTS ONLY — keep this line (EU MDR). Delete for other projects. -->
+          <p class="card-disclaimer">Research demonstration — not a medical device, not for clinical or diagnostic use.</p>
           <ul class="stack"><li>Tag</li><li>Tag</li></ul>
           <div class="card-links">
             <a class="btn btn-sm btn-primary" href="DEMO_URL" target="_blank" rel="noopener">Live demo ↗</a>
@@ -278,8 +281,8 @@
             <li>SVG</li>
           </ul>
           <div class="card-links">
-            <a class="btn btn-sm btn-primary" href="https://dagap.github.io/trade-republic-pnl-ledger/" target="_blank" rel="noopener">Live demo ↗</a>
-            <a class="btn btn-sm" href="https://github.com/dagap/trade-republic-pnl-ledger" target="_blank" rel="noopener">Source ↗</a>
+            <a class="btn btn-sm btn-primary" href="https://dagap.github.io/pnl-ledger/" target="_blank" rel="noopener">Live demo ↗</a>
+            <a class="btn btn-sm" href="https://github.com/dagap/pnl-ledger" target="_blank" rel="noopener">Source ↗</a>
           </div>
         </div>
       </article>
@@ -358,12 +361,13 @@
       </a>
     </div>
     <p class="contact-note">Based in Heidelberg · Remote across Europe · On-site: Heidelberg, Frankfurt, Munich, Berlin</p>
+    <p class="contact-note b2b-note">Services are offered exclusively to businesses (B2B), not to consumers.</p>
   </section>
 
 </main>
 
 <footer class="footer">
-  <p>© <span id="year">2026</span> Dr. Pankaj Daga · Heidelberg, Germany</p>
+  <p>© <span id="year">2026</span> Dr. Pankaj Daga · Heidelberg, Germany · Services for businesses only (B2B)</p>
   <ul class="footer-links">
     <li><a href="mailto:{{EMAIL}}">Email</a></li>
     <li><a href="{{LINKEDIN_URL}}" target="_blank" rel="noopener">LinkedIn</a></li>
