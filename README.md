@@ -32,7 +32,6 @@ still contains `{{…}}` are hidden automatically by CSS until filled in.
 | `{{TELEFON}}` | Impressum | phone number (recommended second fast contact channel) |
 | `{{UST_ID}}` | Impressum | VAT ID — delete the block if you have none |
 | `{{EMAIL_ANBIETER}}` | Datenschutz | your email provider, e.g. "Posteo e.K., Berlin" |
-| `{{LINKEDIN_URL}}` | index | LinkedIn profile (also add to JSON-LD `sameAs`) |
 | `{{BOOKING_URL}}` | index | optional cal.com / Calendly link (link only — never embed the widget) |
 | `{{CV_PDF}}` | index | e.g. `./assets/cv-pankaj-daga.pdf` |
 | `{{GERMAN_LEVEL}}` | index (About, in a comment) | uncomment once decided |
